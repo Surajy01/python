@@ -35,8 +35,27 @@ while True:
 
         print("User registered successfully!")
 
+# Search user
+    elif choice==2:
+        search_id=int(input("Enter user id: "))
+        found=False
 
-    # Exit
+        for user in user_data:
+            if user["id"]==search_id:
+                print("User found:", user)
+                found=True
+                break
+
+        if not found:
+            print("User not found!")
+
+    # Show all users
+    elif choice==3:
+        print("User Records:")
+        for user in user_data:
+            print(user)
+
+
     elif choice==4:
         print("Exiting...")
         break
