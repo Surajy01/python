@@ -1,0 +1,48 @@
+[
+    {
+        "institute_name": "indixpert",
+        "city": "kolkata",
+        "students": [
+            {
+                "id": 101,
+                "name": "Suraj",
+                "age": 24,
+                "course": "Full Stack",
+                "skills": [
+                    "HTML",
+                    "CSS",
+                    "JS"
+                ]
+            },
+            {
+                "id": 102,
+                "name": "Rohan",
+                "age": 25,
+                "course": "Python",
+                "skills": [
+                    "python",
+                    "html",
+                    "css"
+                ]
+            }
+        ]
+    },
+    {
+        "institute_name": "bppimt",
+        "city": "pune",
+        "students": [
+            {
+                "id": 101,
+                "name": "Suraj",
+                "age": 25,
+                "course": "MCA",
+                "skills": [
+                    "HTML",
+                    "CSS",
+                    "Python",
+                    "JS"
+                ]
+            }
+        ]
+    }
+]
